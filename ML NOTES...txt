@@ -1,0 +1,15 @@
+scikit learn - it is the toolbox,that used to train model 
+
+type of ML:
+supervised,-knn,svm
+unsupervised,-cluster,pca
+semi-supervised,
+reinforcement,-
+
+
+GenAI- types
+1.Generative adversarial nlw
+2.variational autoencodes
+
+difusion model
+llms-large lang models
